@@ -68,7 +68,7 @@
         };
 
         const showWinner = (winner, pattern) => {
-            msg.innerText = `🍃 ${winner} Wins! Congratulations 🍃`;
+            msg.innerText = `🍃 ${winner} Wins! 🍃\nCongratulations`;
             msgContainer.classList.remove('hide');
             
             pattern.forEach(index => {
